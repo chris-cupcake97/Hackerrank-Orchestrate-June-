@@ -1,8 +1,7 @@
 # Multimodal Damage-Claim Evidence Reviewer
 
-This repository contains a sanitized portfolio version of a multimodal claim-review system built for an AI orchestration competition.
-
-The system reviews a short claim conversation, one or more submitted images, user-history context, and evidence requirements. It then produces a structured CSV verdict for each claim: whether the image evidence supports the claim, contradicts it, or does not provide enough information.
+This repository contains a sanitized portfolio version of a multimodal claim-review system built for HackerRank Orchestrate June Edition. My overall submission ranked 19th out of 1,773 participants worldwide.
+The system reviews a short claim conversation, submitted images, user-history context, and evidence requirements. It then produces a structured CSV verdict for each claim: whether the image evidence supports the claim, contradicts it, or does not provide enough information.
 
 ## What is included
 
